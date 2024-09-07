@@ -10,6 +10,7 @@
 ## Sección 2 3 4: Entendimiento y preparación de los datos - Modelado y evaluación - Análisis de Resultados
 En el informe:
 [ProyectoBIFinal.ipynb](https://github.com/CodeGao21/ProyectoBIFinal2024/blob/main/ProyectoBIFinal.ipynb)
+IMPORTANTE: Las predicciones finales se guardaron en el archivo datafinal_with_predictions.xlsx
 ## Sección 5: Mapa de actores relacionado con el producto de datos creado
 | **Rol dentro de la organización**       | **Tipo de actor** | **Beneficio**                                                                                  | **Riesgo**                                                                                                      |
 |----------------------------------------|------------------|------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
