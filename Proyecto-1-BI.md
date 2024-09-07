@@ -11,7 +11,7 @@
 En el informe:
 * [ProyectoBIFinal.ipynb](https://github.com/CodeGao21/ProyectoBIFinal2024/blob/main/ProyectoBIFinal.ipynb)
 * IMPORTANTE: Las predicciones finales se guardaron en el archivo datafinal_with_predictions.xlsx
-*[datafinal_with_predictions.xlsx](https://github.com/CodeGao21/ProyectoBIFinal2024/blob/main/datafinal_with_predictions.xlsx)
+* [datafinal_with_predictions.xlsx](https://github.com/CodeGao21/ProyectoBIFinal2024/blob/main/datafinal_with_predictions.xlsx)
 ## Sección 5: Mapa de actores relacionado con el producto de datos creado
 | **Rol dentro de la organización**       | **Tipo de actor** | **Beneficio**                                                                                  | **Riesgo**                                                                                                      |
 |----------------------------------------|------------------|------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
