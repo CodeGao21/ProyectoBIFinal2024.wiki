@@ -9,7 +9,7 @@
 | Enfoque analítico. Descripción de la categoría de análisis (descriptivo, predictivo, etc.), tipo y tarea de aprendizaje, técnicas y algoritmos propuestos | El enfoque analítico es predictivo, utilizando técnicas de clasificación supervisada para mapear opiniones ciudadanas a los ODS 3, 4 y 5. La tarea de aprendizaje es la clasificación de texto, y se propone utilizar los siguientes algoritmos debido a la naturaleza balanceada de las categorías: Multinomial Naive Bayes (MNB), Complement Naive Bayes (CNB), Support Vector Classifier (SVC), Random Forest (RF), Gradient Boosting (GB), y Logistic Regression (LR). Estos modelos permiten manejar datos textuales y realizar una clasificación precisa de opiniones. |
 ## Sección 2 3 4: Entendimiento y preparación de los datos - Modelado y evaluación - Análisis de Resultados
 En el informe:
-[ProyectoBIFinal.ipynb](https://github.com/BI-2024-2/P1/blob/main/ProyectoBIFinal.ipynb)
+[ProyectoBIFinal.ipynb](https://github.com/CodeGao21/ProyectoBIFinal2024.git)
 ## Sección 5: Mapa de actores relacionado con el producto de datos creado
 | **Rol dentro de la organización**       | **Tipo de actor** | **Beneficio**                                                                                  | **Riesgo**                                                                                                      |
 |----------------------------------------|------------------|------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
